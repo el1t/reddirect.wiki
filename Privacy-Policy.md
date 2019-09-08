@@ -1,0 +1,1 @@
+We don't collect, store, use, or transfer any personal data. The app & extension are completely offline.
